@@ -1,0 +1,10 @@
+## Setup
+
+Create virtual environment:
+python -m venv env
+
+Activate:
+source env/bin/activate
+
+Install dependencies:
+pip install -r requirements.txt
